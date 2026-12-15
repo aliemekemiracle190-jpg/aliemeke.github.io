@@ -4,7 +4,7 @@ An interactive Excel dashboard that analyses who buys bikes, using
 demographic and location data, to help the business understand its
 customer base and target its marketing.
 
-![Dashboard Preview](images/dashboard.png)
+![Dashboard Preview](dashboard.png)
 
 ## 📌 Project Objective
 To identify the typical bike buyer by age, gender, occupation, marital
