@@ -33,10 +33,6 @@ status, home ownership, region and commute distance.
 - Slicers (Occupation, Marital Status, Region)
 - Data cleaning and dashboard design
 
-## 📁 Repository Structure
-- `Bike_Sales.xlsx` – workbook containing the data, pivot tables and dashboard
-- `images/dashboard.png` – dashboard screenshot
-
 ## 🔍 Dashboard Features
 - Age distribution, gender, occupation, commute distance and region charts
 - KPI cards for home owners and married buyers
